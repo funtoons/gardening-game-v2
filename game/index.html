@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loam &amp; Lantern — a season-calendar gardening game</title>
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/panels.css">
+<link rel="stylesheet" href="./css/beds.css">
+<link rel="stylesheet" href="./css/calendar.css">
+</head>
+<body data-season="Summer">
+<div id="app">
+  <header id="topbar"></header>
+  <main id="layout">
+    <aside id="seed-panel" class="panel" aria-label="Seed pouch"></aside>
+    <section id="center">
+      <div id="scene"></div>
+      <div id="beds" aria-label="Garden beds"></div>
+    </section>
+    <aside id="right">
+      <section id="orders-panel" class="panel" aria-label="Market orders"></section>
+      <section id="upgrades-panel" class="panel" aria-label="Upgrades"></section>
+      <section id="basket-panel" class="panel" aria-label="Harvest basket"></section>
+    </aside>
+  </main>
+  <footer id="bottom">
+    <section id="calendar-panel" class="panel" aria-label="Season calendar"></section>
+    <section id="jobs-panel" class="panel" aria-label="Jobs and quests"></section>
+    <section id="tools-panel" class="panel" aria-label="Tools"></section>
+  </footer>
+  <div id="shop-modal" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

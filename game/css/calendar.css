@@ -1,0 +1,18 @@
+/* The 28-day season calendar: weather for every day, today ringed in amber. */
+.calendar-grid { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }
+.cal-day {
+  background: #fffdf4; border: 1.5px solid #d9bd85; border-radius: 8px; text-align: center;
+  padding: 1px 0 2px; line-height: 1.1; position: relative;
+}
+.cal-day .d-num { font-size: 10px; font-weight: 900; color: #7a5222; }
+.cal-day .d-icon { font-size: 15px; display: block; margin: 1px 0; }
+.cal-day .d-temp { font-size: 9px; font-weight: 700; color: #a67c3f; }
+.cal-day.past { opacity: .55; }
+.cal-day.today { border: 2.5px solid #d97b16; background: #ffe1a8; box-shadow: 0 0 0 2px #fff inset; opacity: 1; }
+.cal-day.today .d-num { color: #8a4b00; }
+.cal-day .d-today { position: absolute; top: -7px; left: 50%; transform: translateX(-50%);
+  background: #d97b16; color: #fff; font-size: 8px; font-weight: 900; letter-spacing: .5px;
+  border-radius: 99px; padding: 0 6px; }
+.cal-day .d-fest { position: absolute; bottom: 1px; right: 3px; font-size: 9px; color: #c25e00; }
+.calendar-legend { margin-top: 4px; font-size: 10px; font-weight: 700; color: #7a5222;
+  display: flex; gap: 14px; white-space: nowrap; }
